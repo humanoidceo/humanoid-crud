@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "humanoid-crud"
+version = "0.1.0"
+description = "One-line CRUD registration for Django REST Framework. Built on top of DRF's mixins/generics so you never have to write a Serializer, ViewSet, or router.register() by hand for the common case."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+    { name = "Your Name" }
+]
+keywords = ["django", "django-rest-framework", "drf", "crud", "api", "rest"]
+classifiers = [
+    "Framework :: Django",
+    "Framework :: Django :: 4",
+    "Framework :: Django :: 5",
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "djangorestframework>=3.14",
+]
+
+[project.optional-dependencies]
+filters = ["django-filter>=23.0"]
+
+[project.urls]
+Homepage = "https://github.com/yourname/humanoid-crud"
+Repository = "https://github.com/yourname/humanoid-crud"
+
+# Tell setuptools the package lives under src/, named humanoid_crud
+[tool.setuptools.packages.find]
+where = ["src"]
